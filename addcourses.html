@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Course Organizer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" href="icon.png">
+</head>
+<body>
+       <div class="fex">
+    <nav class="navbar">
+        <ul class="nav">
+            <li class="num1"><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+            <li><a href="mycourses.html"><i class="fa-solid fa-book"></i> My Course</a></li>
+            <li class="active"><a class="active" href="addcourses.html"><i class="fa-solid fa-plus"></i> Add Course</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-address-book"></i> Contact Us</a></li>
+        </ul>
+    </nav>
+</div> <!--قفله ال fex-->
+
+
+
+
+
+
+        <section id="add-course" class="page">
+    <div class="form-container">
+        <h2 class="form-title">Add New Course</h2>
+        
+        <form class="course-form">
+            <div class="input-group">
+                <label for="course-name">Course Name</label>
+                <input type="text" id="course-name" placeholder="Enter the course name">
+            </div>
+
+            <div class="input-group">
+                <label for="instructor">Instructor</label>
+                <input type="text" id="instructor" placeholder="Dr..">
+            </div>
+
+            <div class="input-group">
+                <label for="credits">Credit Hours</label>
+                <select id="credits">
+                    <option value="1">1 Credit</option>
+                    <option value="2">2 Credits</option>
+                    <option value="3" selected>3 Credits</option>
+                    <option value="4">4 Credits</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="notes">Notes</label>
+                <textarea id="notes" rows="4" placeholder="Any notes about this course..."></textarea>
+            </div>
+
+            <button type="submit" class="add-btn">Add Course</button>
+        </form>
+    </div>
+</section>
+ <footer class="main-footer">
+        <p>© 2026 <span class="highlight">Course Organizer</span> — All rights reserved</p>
+    </footer>
+</section>
+</body>
